@@ -1,0 +1,34 @@
+# TEP Boards for Proteus - boards
+# These boards run in Proteus with the TEP board libraries (www.TheEngineeringProjects.com): each looks and works like the real
+# board, while the sketch runs on a hidden ATmega2560. Compile here, then Sketch > Export Compiled Binary, and give Proteus the
+# .hex file (the board's PROGRAM property). Upload is not used.
+
+menu.cpu=Processor
+
+##############################################################
+esp32devkitv1.name=ESP32 DevKit V1 (TEP Proteus)
+esp32devkitv1.upload.tool=avrdude
+esp32devkitv1.upload.protocol=wiring
+esp32devkitv1.upload.maximum_size=253952
+esp32devkitv1.upload.maximum_data_size=8192
+esp32devkitv1.upload.speed=115200
+esp32devkitv1.build.mcu=atmega2560
+esp32devkitv1.build.f_cpu=16000000L
+esp32devkitv1.build.board=ESP32_DEV_TEP
+esp32devkitv1.build.core=tep32
+esp32devkitv1.build.variant=esp32_devkit_v1
+esp32devkitv1.build.extra_flags=-DTEP_ESP32_BOARD -DARDUINO_ESP32_DEV_TEP
+
+##############################################################
+esp32devkitc.name=ESP32-DevKitC V4 (TEP Proteus)
+esp32devkitc.upload.tool=avrdude
+esp32devkitc.upload.protocol=wiring
+esp32devkitc.upload.maximum_size=253952
+esp32devkitc.upload.maximum_data_size=8192
+esp32devkitc.upload.speed=115200
+esp32devkitc.build.mcu=atmega2560
+esp32devkitc.build.f_cpu=16000000L
+esp32devkitc.build.board=ESP32_DEVKITC_TEP
+esp32devkitc.build.core=tep32
+esp32devkitc.build.variant=esp32_devkitc_v4
+esp32devkitc.build.extra_flags=-DTEP_ESP32_BOARD -DARDUINO_ESP32_DEVKITC_TEP
